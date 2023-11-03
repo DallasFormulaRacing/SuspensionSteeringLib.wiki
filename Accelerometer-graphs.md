@@ -2,7 +2,7 @@ Find Graphs of Understeer, Oversteer, and Yaw
 Definitions
 - understeer: car steers less than what the driver commands
 - oversteer: car steers more than what the driver commands
-- yaw: deviation of the vehicle shifting from its center of gravity to the left or right 
+- yaw(z): deviation of the vehicle shifting from its center of gravity to the left or right 
 
 Formulas and Conversions(using a difference in values from the rear and front accelerometers)
 
@@ -10,7 +10,8 @@ Understeer/Oversteer: https://the-contact-patch.com/book/road/c0418-oversteer-an
 
 Yaw: https://folk.ntnu.no/skoge/prost/proceedings/acc05/PDFs/Papers/0080_WeA14_1.pdf
 
-How will we use accelerometers to create graphs?
+How will we use accelerometers(measures change in lateral acceleration) to create graphs?
+- Find conversion equation & make branch
 - Formulas
 - Variables and what they mean
 - Conversions to voltage. Find constant for 1g
