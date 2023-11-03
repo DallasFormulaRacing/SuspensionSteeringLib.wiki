@@ -1,11 +1,24 @@
-Find graphs of understeer, oversteer, and yaw 
+Find Graphs of Understeer, Oversteer, and Yaw 
+  Definitions
 - understeer: car steers less than what the driver commands
 - oversteer: car steers more than what the driver commands
-- yaw: when the weight of the vehicle shifts from its center of gravity to the left or right
+- yaw: deviation of the vehicle shifting from its center of gravity to the left or right 
 
-Formulas and conversions using a difference in values from the rear and front accelerometers.
-Understeer and Oversteer
+Formulas and Conversions(using a difference in values from the rear and front accelerometers)
+   Understeer/Oversteer:
 https://the-contact-patch.com/book/road/c0418-oversteer-and-understeer#:~:text=The%20cornering%20equation&text=It%20is%20known%20as%20the,is%20positive%20the%20car%20oversteers.
+   Yaw: https://folk.ntnu.no/skoge/prost/proceedings/acc05/PDFs/Papers/0080_WeA14_1.pdf
 
-Yaw
-https://folk.ntnu.no/skoge/prost/proceedings/acc05/PDFs/Papers/0080_WeA14_1.pdf
+How will we use accelerometers to create graphs?
+- Formulas
+- Variables and what they mean
+- Conversions to voltage. Find constant for 1g
+- repoanalysis.pi in suspension chat is similar to what we will eventually create
+- Use box pdfs
+
+Box Notes
+   Chapter 2 Data Analysis Software Requirements Page 9: 
+Run chart of average understeer per lap of a complete race with 3 drivers on the same car. There is a clear trend of more oversteer (lower understeer angle average) for Driver 1 and Driver 3. Driver 2 develops more understeer over time. Y axis: Average understeer angle. X-axis: Lap number of Driver 1, 2, & 3
+
+   Page 17:
+Channel grouping for understeer/oversteer should have speed, throttle position, front lateral g-force, real lateral g-force, steering angle, understeer angle
