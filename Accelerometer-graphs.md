@@ -7,6 +7,7 @@ Definitions
 Formulas and Conversions(using a difference in values from the rear and front accelerometers)
 
 Understeer/Oversteer: https://the-contact-patch.com/book/road/c0418-oversteer-and-understeer#:~:text=The%20cornering%20equation&text=It%20is%20known%20as%20the,is%20positive%20the%20car%20oversteers.
+
 https://xgn.com.au/index.php?topic=439.0
 
 Yaw: https://folk.ntnu.no/skoge/prost/proceedings/acc05/PDFs/Papers/0080_WeA14_1.pdf
