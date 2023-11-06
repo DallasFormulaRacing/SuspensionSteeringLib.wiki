@@ -1,4 +1,4 @@
-# Understeer, Oversteer, and Yaw 
+## Understeer, Oversteer, and Yaw 
 Definitions
 - understeer: car steers less than what the driver commands
 - oversteer: car steers more than what the driver commands
