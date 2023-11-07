@@ -1,12 +1,17 @@
-## Understeer, Oversteer, and Yaw 
-Definitions
+## Understeer
 - understeer: car steers less than what the driver commands
+
+## Oversteer
 - oversteer: car steers more than what the driver commands
+
+## Yaw
 - yaw(z): deviation of the vehicle shifting from its center of gravity to the left or right 
 
 Formulas and Conversions(using a difference in values from the rear and front accelerometers)
 
-Understeer/Oversteer: https://the-contact-patch.com/book/road/c0418-oversteer-and-understeer#:~:text=The%20cornering%20equation&text=It%20is%20known%20as%20the,is%20positive%20the%20car%20oversteers.
+Understeer/Oversteer: https://the-contact-patch.com/book/road/c0418-
+<img width="251" alt="Screenshot 2023-11-06 at 11 58 57 PM" src="https://github.com/DallasFormulaRacing/SuspensionSteeringLib/assets/45609663/6862ea2a-11cc-48a7-9c21-325958f2382f">
+oversteer-and-understeer#:~:text=The%20cornering%20equation&text=It%20is%20known%20as%20the,is%20positive%20the%20car%20oversteers.
 
 Yaw: https://folk.ntnu.no/skoge/prost/proceedings/acc05/PDFs/Papers/0080_WeA14_1.pdf
 
