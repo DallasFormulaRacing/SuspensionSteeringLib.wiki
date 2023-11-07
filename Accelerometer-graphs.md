@@ -9,6 +9,9 @@ More information regarding the cornering equation:
 https://the-contact-patch.com/book/road/c0418-
 oversteer-and-understeer#:~:text=The%20cornering%20equation&text=It%20is%20known%20as%20the,is%20positive%20the%20car%20oversteers.
 
+### From the textbook:
+Channel grouping for understeer/oversteer should have speed, throttle position, front lateral g-force, real lateral g-force, steering angle, understeer angle (p.17)
+
 ## Yaw
 - yaw(z): deviation of the vehicle shifting from its center of gravity to the left or right 
 
@@ -19,9 +22,6 @@ Yaw: https://folk.ntnu.no/skoge/prost/proceedings/acc05/PDFs/Papers/0080_WeA14_1
 Box Notes
 Chapter 2 Data Analysis Software Requirements Page 9: 
 Run chart of average understeer per lap of a complete race with 3 drivers on the same car. There is a clear trend of more oversteer (lower understeer angle average) for Driver 1 and Driver 3. Driver 2 develops more understeer over time. Y axis: Average understeer angle. X-axis: Lap number of Driver 1, 2, & 3
-
-Page 17:
-Channel grouping for understeer/oversteer should have speed, throttle position, front lateral g-force, real lateral g-force, steering angle, understeer angle
 
 How will we use accelerometers(measures change in lateral acceleration) to create graphs?
 - Find conversion equation & make branch
