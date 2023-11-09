@@ -27,7 +27,9 @@ Where displacement2 and displacement1 are the displacements at two different tim
 •	How to use Accelerometers on the Car to get Damper Plots?
 -	Attach the Accelerometers on the car’s body or suspension correctly to measure the acceleration. 
 -	Use the measured Acceleration reading from the Accelerometer to calculate Force:
-o	Force (N) = Mass (kg) * Acceleration (m/s^2). Make sure to account for the mass of the specific parts of the car to which the accelerometer is attached.
+o	Force (N) = Mass (kg) * Acceleration (m/s^2). Make sure to account for the mass of the specific parts of the car to which the accelerometer is
+*  
+attached.
 o	If you have velocity data, integrate the acceleration data to get velocity data, and then use this data to plot Force vs. Velocity.
 o	Velocity (m/s) = Acceleration (m/s^2) * TimeInterval (sec).
 
