@@ -2,13 +2,13 @@
 - understeer: car steers less than what the driver commands
 - oversteer: car steers more than what the driver commands
 
-### The Cornering Equation
+## The Cornering Equation
 <img width="251" alt="Screenshot 2023-11-06 at 11 58 57 PM" src="https://github.com/DallasFormulaRacing/SuspensionSteeringLib/assets/45609663/6862ea2a-11cc-48a7-9c21-325958f2382f">
 
 More information regarding the cornering equation: 
 https://the-contact-patch.com/book/road/c0418-oversteer-and-understeer#:~:text=The%20cornering%20equation&text=It%20is%20known%20as%20the,is%20positive%20the%20car%20oversteers.
 
-### From the textbook:
+## From the textbook:
 Channel grouping for understeer/oversteer should have speed, throttle position, front lateral g-force, real lateral g-force, steering angle, understeer angle (p.17)
 
 ## Yaw
