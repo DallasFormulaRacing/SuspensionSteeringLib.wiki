@@ -1,8 +1,0 @@
-Suspension, i know we want linear potentiometer data for all 4 tires. We can translate this to wheel load through the spring constant and maybe arb strain i need to refer to some resources to see exactly how displacement is correlated to loads. But having plots for wheel loads over time would be good and we can work more on this correlating arb deflection to wheel loads. Then aero to wheel loads .......
-
-Also we would like these linear potentiometers to be used to make damper plots. I forget how these are made exactly but we can see the curve of the travel and it varies as we change compression and rebound damping. Ideally we get a nice bell curve, but for the actual calculation behind translating potentiometer data the this graph Im not sure about.
-Accelerometers are also good for pretty much every subteam
-But if we can have 2 Accelerometers on the front and the back of the car, then we can get the difference in these to measure over/understeer and yaw characteristics
-From these i imagine we can also get chassis roll angle and pitch angle and what not which we can correlate to wheel loads, lateral accelerations, etc
-Tire pressure and temperature sensors could be cool as well. We had ideas of temp sensors, but they never came through to actual physical prototypes.
-Getting data on real time camber and slip angle could also be beneficial. Camber would be simpler with just an sensor on the wheel to measure angle. But slip angle we would probably need to compare wheel turn angle to trajectory through accelerometer data or what not idk.
