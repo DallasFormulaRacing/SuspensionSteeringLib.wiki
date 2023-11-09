@@ -26,6 +26,5 @@ How will we use accelerometers(measures change in lateral acceleration) to creat
 - Find conversion equation & make branch
 - Formulas
 - Variables and what they mean
-- Conversions to voltage. Find constant for 1g
+- Conversions to voltage. For week of 11/6: Find accelerometer voltage to 1 gs(acceleration due to gravity) conversion factor.
 - repoanalysis.pi in suspension chat is similar to what we will eventually create
-- Use box pdfs
