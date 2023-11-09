@@ -1,4 +1,4 @@
-# Intro
+## Intro
 This library will be used by the steering and suspension subteam to aid in the creation of various visualizations and transformations. The focus of the library will be the conversion equations which it will house as well the visualizations it creates.
 
 ## Technologies used
