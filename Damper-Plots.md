@@ -38,3 +38,36 @@ o	Ensure that the units are consistent (e.g., force in Newtons, displacement in 
 o	Ensure that the sensors are calibrated and securely mounted to avoid any inaccuracies in the measurements.
 o	Account for any external factors that may affect the readings, such as temperature, vibration, or other environmental conditions.
 o	Verify the accuracy of the conversion factors and the mass of the components involved.
+
+##Calculations
+Damper Plots are Velocity (x) vs Damping force exerted by the damper (y)
+calculating velocity: Vi = Vi-1 + Ai * Time interval between measurements
+Sample Code:
+`import numpy as np
+
+def calculate_velocity(accelerations, time_intervals):
+    """
+    Calculate velocity from acceleration data.
+
+    :param accelerations: List or array of acceleration values.
+    :param time_intervals: List or array of time intervals.
+    :return: List of velocity values.
+    """
+    velocities = [0]  # starting with an initial velocity of 0
+    for i in range(1, len(accelerations)):
+        # Velocity = Previous Velocity + (Acceleration * Time Interval)
+        velocity = velocities[i-1] + accelerations[i] * time_intervals[i]
+        velocities.append(velocity)
+    return velocities
+
+# Example data
+accelerations = [0.5, 0.6, 0.55, 0.4, 0.3]  # Accelerations in m/s^2
+time_stamps = [0, 1, 2, 3, 4]  # Time stamps in seconds
+
+# Calculate time intervals
+time_intervals = np.diff(time_stamps)
+
+# Calculate velocities
+velocities = calculate_velocity(accelerations, time_intervals)
+
+print("Velocities:", velocities)`
