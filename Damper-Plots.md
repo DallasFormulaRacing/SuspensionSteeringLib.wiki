@@ -68,13 +68,11 @@ print("Velocities:", velocities)
 ```
 
 ```
-import numpy as np
-
 def calculate_velocity(displacements, time_stamps):
     """
-    Calculate velocity from displacement data.
+    Another method of calculating velocity from displacement data.
 
-    :param displacements: List or array of displacement values.
+    :param displacements: List or array of displacement values. Displacement values will need to be calculated for this to work, this will be the difference in position between the starting point and its positions at each interval, this will also need to be a new DF
     :param time_stamps: List or array of time stamps.
     :return: List of velocity values.
     """
@@ -97,15 +95,6 @@ def estimate_damping_force(velocities, damping_coefficient):
     damping_forces = [damping_coefficient * v for v in velocities]
     return damping_forces
 
-# Example usage
-displacements = [0.0, 0.1, 0.2, 0.15, 0.1]  # Replace with your data
-time_stamps = [0, 1, 2, 3, 4]  # Replace with your data
-damping_coefficient = 0.5  # Replace with the actual coefficient
-
-velocities = calculate_velocity(displacements, time_stamps)
-damping_forces = estimate_damping_force(velocities, damping_coefficient)
-
-print("Velocities:", velocities)
-print("Damping Forces:", damping_forces)
 
 ```
+After these are found we simply need to plot them
