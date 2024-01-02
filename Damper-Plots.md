@@ -60,14 +60,11 @@ def calculate_velocity(accelerations, time_intervals):
         velocities.append(velocity)
     return velocities
 
-# Example data
 accelerations = [0.5, 0.6, 0.55, 0.4, 0.3]  # Accelerations in m/s^2
 time_stamps = [0, 1, 2, 3, 4]  # Time stamps in seconds
 
-# Calculate time intervals
 time_intervals = np.diff(time_stamps)
 
-# Calculate velocities
 velocities = calculate_velocity(accelerations, time_intervals)
 
 print("Velocities:", velocities)`
