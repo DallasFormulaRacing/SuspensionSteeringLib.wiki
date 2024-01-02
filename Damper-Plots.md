@@ -39,7 +39,7 @@ o	Ensure that the sensors are calibrated and securely mounted to avoid any inacc
 o	Account for any external factors that may affect the readings, such as temperature, vibration, or other environmental conditions.
 o	Verify the accuracy of the conversion factors and the mass of the components involved.
 
-##Calculations
+## Calculations
 Damper Plots are Velocity (x) vs Damping force exerted by the damper (y)
 calculating velocity: Vi = Vi-1 + Ai * Time interval between measurements
 Sample Code:
