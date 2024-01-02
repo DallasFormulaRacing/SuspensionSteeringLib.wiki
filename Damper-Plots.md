@@ -50,8 +50,8 @@ def calculate_velocity(accelerations, time_intervals):
     """
     Calculate velocity from acceleration data.
 
-    :param accelerations: List or array of acceleration values.
-    :param time_intervals: List or array of time intervals.
+    :param accelerations: DataFrame of acceleration values.
+    :param time_intervals: DataFrame column for time values.
     :return: List of velocity values.
     """
     velocities = [0]  # starting with an initial velocity of 0
