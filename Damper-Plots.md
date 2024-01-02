@@ -43,7 +43,8 @@ o	Verify the accuracy of the conversion factors and the mass of the components i
 Damper Plots are Velocity (x) vs Damping force exerted by the damper (y)
 calculating velocity: Vi = Vi-1 + Ai * Time interval between measurements
 Sample Code:
-`import numpy as np
+
+```import numpy as np
 
 def calculate_velocity(accelerations, time_intervals):
     """
@@ -67,4 +68,5 @@ time_intervals = np.diff(time_stamps)
 
 velocities = calculate_velocity(accelerations, time_intervals)
 
-print("Velocities:", velocities)`
+print("Velocities:", velocities)
+```
