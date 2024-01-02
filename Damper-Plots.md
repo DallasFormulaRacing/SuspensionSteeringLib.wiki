@@ -38,7 +38,7 @@ o	Verify the accuracy of the conversion factors and the mass of the components i
 ## Calculations
 Damper Plots are Velocity (x) vs Damping force exerted by the damper (y)
 calculating velocity: Vi = Vi-1 + Ai * Time interval between measurements
-Sample Code:
+Sample Code for calculating velocity using accelerometers:
 
 ```import numpy as np
 
@@ -65,4 +65,47 @@ time_intervals = np.diff(time_stamps)
 velocities = calculate_velocity(accelerations, time_intervals)
 
 print("Velocities:", velocities)
+```
+
+```
+import numpy as np
+
+def calculate_velocity(displacements, time_stamps):
+    """
+    Calculate velocity from displacement data.
+
+    :param displacements: List or array of displacement values.
+    :param time_stamps: List or array of time stamps.
+    :return: List of velocity values.
+    """
+    velocities = []
+    for i in range(1, len(displacements)):
+        delta_x = displacements[i] - displacements[i - 1]
+        delta_t = time_stamps[i] - time_stamps[i - 1]
+        velocity = delta_x / delta_t
+        velocities.append(velocity)
+    return velocities
+
+def estimate_damping_force(velocities, damping_coefficient):
+    """
+    Estimate the damping force using the damping coefficient and velocity.
+
+    :param velocities: List or array of velocity values.
+    :param damping_coefficient: Damping coefficient (constant).
+    :return: List of estimated damping forces.
+    """
+    damping_forces = [damping_coefficient * v for v in velocities]
+    return damping_forces
+
+# Example usage
+displacements = [0.0, 0.1, 0.2, 0.15, 0.1]  # Replace with your data
+time_stamps = [0, 1, 2, 3, 4]  # Replace with your data
+damping_coefficient = 0.5  # Replace with the actual coefficient
+
+velocities = calculate_velocity(displacements, time_stamps)
+damping_forces = estimate_damping_force(velocities, damping_coefficient)
+
+print("Velocities:", velocities)
+print("Damping Forces:", damping_forces)
+
 ```
