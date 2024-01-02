@@ -2,12 +2,8 @@
 
 •	Understanding the implications of different speed groups (low, mid, and high speeds) on suspension performance aids in fine-tuning the suspension for optimal handling and control.
 
-•	The ability to utilize shock dyno graphs provides a competitive edge by enabling precise adjustments to match driving or riding styles and optimize vehicle performance.
-
 ## What is it ?
 •	Force (y-axis- Newtons) vs. Velocity (x-axis- mm/sec) or Force vs. Displacement(mm)
-
-•	Compression Force (top) and Rebound (bottom) on the linpots are graphed as a Damper. Often called Damper Dyno are used to measure the suspension of a vehicle. 
 
 •	A good damper plot graph helps in understanding how the force changes with the displacement or velocity. It provides insights into how effectively the damper can reduce vibrations and prevent excessive movement
 
