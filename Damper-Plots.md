@@ -40,7 +40,8 @@ Damper Plots are Velocity (x) vs Damping force exerted by the damper (y)
 calculating velocity: Vi = Vi-1 + Ai * Time interval between measurements
 Sample Code for calculating velocity using accelerometers:
 
-```import numpy as np
+```python
+import numpy as np
 
 def calculate_velocity(accelerations, time_intervals):
     """
@@ -67,7 +68,7 @@ velocities = calculate_velocity(accelerations, time_intervals)
 print("Velocities:", velocities)
 ```
 
-```
+```python
 def calculate_velocity(displacements, time_stamps):
     """
     Another method of calculating velocity from displacement data.
