@@ -1,11 +1,11 @@
-### Definitions
+## Definitions
 - Slip Angle = difference between the direction a wheel is pointing and the direction a wheel is traveling. This may be different for all four wheels
 - Cornering Stiffness = how much lateral force a wheel experiences at a given slip angle. Manufacturers often provide tables explaining what the cornering stiffness of their wheels will be under various conditions
 - Understeer = car doesn't turn as much as the driver commands
 - Neutral Steer = car turns exactly the way the driver commands
 - Oversteer = car turns more than the driver commands
 
-### Explanations
+## Explanations
 
 A moving car's velocity is made up of two components: longitudinal velocity (forwards and backwards), and lateral velocity (side to side). A car that is moving forwards or backwards has only a longitudinal velocity, and in order to turn, its wheels have to convert some of that to lateral velocity. The higher the lateral velocity, the tighter the turn. 
 
@@ -17,7 +17,7 @@ Understeering, neutral steering, and oversteering occur due to differences in la
 
 In neutral steering, the front and rear wheel slip angles are approximately equal, leading to a more balanced distribution of lateral forces. In oversteering, the rear wheels' slip angles are typically much larger than the front wheels' and may exceed the peak slip angle, lowering the amount of lateral force acting on the rear of the car. As a result, the turn is narrower than what the driver commands. 
 
-### Formulas
+## Formulas
 - Slip Angle = Lateral Force / Cornering Stiffness
 - Slip Angle = arctan(Lateral Velocity / Longitudinal Velocity)
 
@@ -29,13 +29,13 @@ Cornering Stiffness in N/degrees
 
 Lateral and Longitudinal Velocity in m/s
 
-### Graph Ideas
+## Graph Ideas
 - Slip angle vs steering wheel angle (one graph for each wheel)
 - Slip angle vs longitudinal velocity (one graph for each wheel)
 - Slip angle vs wheel load (one graph for each wheel)
 - Slip angle vs lateral force (one graph for each wheel)
 
-### Further Reading
+## Further Reading
 - Chapter 7 of Analysis Techniques for Racecar Data Acquisition (in Box folder)
 - [Slip Angles - Tire Traction - Explained](https://www.youtube.com/watch?v=9bs2cEyK7Uo)
 - [Understeer vs Oversteer - Explained](https://www.youtube.com/watch?v=CsVg2DE0ef8)
