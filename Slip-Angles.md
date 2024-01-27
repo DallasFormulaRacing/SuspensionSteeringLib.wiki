@@ -31,7 +31,7 @@ In neutral steering, the front and rear wheel slip angles are approximately equa
 
 **Lateral Acceleration in m/s^2**
 
-Calculating the lateral force on each wheel requires the wheel load and lateral acceleration for each wheel. [Wheel Load Vs. Acceleration](https://github.com/DallasFormulaRacing/SuspensionSteeringLib/wiki/Wheel-Load-Vs.-Acceleration) explains how to calculate wheel load using data from the four linear potentiometers. The car has two analog accelerometers (currently being replaced with digital ones), one above the front axle and one above the rear axle. These can measure lateral acceleration (in the z-axis) in volts, which then have to be converted to m/s^2 in conversions.py. Once you have the wheel load and the lateral acceleration for each wheel, you can calculate the lateral force acting on each wheel.
+Calculating the lateral force on each wheel requires the wheel load and lateral acceleration for each wheel. [Wheel Load Vs. Acceleration](https://github.com/DallasFormulaRacing/SuspensionSteeringLib/wiki/Wheel-Load-Vs.-Acceleration) explains how to calculate wheel load using data from the four linear potentiometers. The car has two analog accelerometers (currently being replaced with digital ones), one above the front axle and one above the rear axle. These can measure lateral acceleration (in the y-axis) in volts, which then have to be converted to m/s^2 in conversions.py. Once you have the wheel load and the lateral acceleration for each wheel, you can calculate the lateral force acting on each wheel.
 
 The slip angle for each wheel is the lateral force divided by the cornering stiffness. 
 
@@ -47,7 +47,7 @@ The slip angle for each wheel is the lateral force divided by the cornering stif
 
 **Time in seconds**
 
-The two accelerometers (one above the front axle, one above the rear axle) provide a CSV file with the car's longitudinal acceleration (x-axis) and lateral acceleration (z-axis) at various points in time. Since the car's initial velocity is 0, you can calculate the car's longitudinal and lateral velocity at various points in time, which can be used to calculate slip angles.
+The two accelerometers (one above the front axle, one above the rear axle) provide a CSV file with the car's longitudinal acceleration (x-axis) and lateral acceleration (y-axis) at various points in time. Since the car's initial velocity is 0, you can calculate the car's longitudinal and lateral velocity at various points in time, which can be used to calculate slip angles.
 
 Because there are two accelerometers and not four, you can get acceleration readings for the front and rear axles, but you can't get acceleration readings for individual wheels. This means you can't calculate slip angles for individual wheels, only for the front wheels and the back wheels. Therefore, this method should not be the primary method and should only be used to check the first method. 
 
