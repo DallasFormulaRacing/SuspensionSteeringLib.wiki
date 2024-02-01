@@ -15,4 +15,4 @@
 $\theta_{pitch} = atan2(\frac{Y}{\sqrt{X^2 + Z^2}})$
 
 * Formula for roll:
-$\theta_{roll} = atan2(- \frac{X}{Z})
+$\theta_{roll} = atan2(- \frac{X}{Z})$
