@@ -1,6 +1,5 @@
 ### Prerequisite information
 
-* 
 * Objective is to use the X, Y and Z values from the accelerometer to find the pitch and roll angles.
 * Pitch angle:
   * Pitch angle refers to the rotation of the car about its lateral axis (X-axis), causing the front or rear to tilt up or down.
@@ -12,4 +11,18 @@
   * Roll affects the car's weight transfer, cornering grip, and stability. Excessive roll can lead to reduced tire contact patch and compromised cornering performance. Proper roll control enhances cornering ability by maintaining optimal tire contact and minimizing body roll.
 
 ### Conversions and Formulas
-* There is no need to convert the accelerometer values
+* Formula for pitch:
+θ 
+pitch
+​
+ =atan2( 
+X 
+2
+ +Z 
+2
+ 
+​
+ 
+Y
+​
+ )
