@@ -12,4 +12,4 @@
 
 ### Conversions and Formulas
 * Formula for pitch: 
-\theta_{pitch} = atan2(\frac{Y}{\sqrt{X^2 + Z^2}})
+$\theta_{pitch} = atan2(\frac{Y}{\sqrt{X^2 + Z^2}})$
