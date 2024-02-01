@@ -11,18 +11,5 @@
   * Roll affects the car's weight transfer, cornering grip, and stability. Excessive roll can lead to reduced tire contact patch and compromised cornering performance. Proper roll control enhances cornering ability by maintaining optimal tire contact and minimizing body roll.
 
 ### Conversions and Formulas
-* Formula for pitch:
-θ 
-pitch
-​
- =atan2( 
-X 
-2
- +Z 
-2
- 
-​
- 
-Y
-​
- )
+* Formula for pitch: 
+$ \theta_{pitch} = atan2(\frac{Y}{\sqrt{X^2 + Z^2}}) $
